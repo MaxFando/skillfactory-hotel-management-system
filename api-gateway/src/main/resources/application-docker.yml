@@ -1,0 +1,24 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: api-gateway
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://eureka-server:8761/eureka/
+    register-with-eureka: true
+    fetch-registry: true
+  instance:
+    prefer-ip-address: true
+    hostname: api-gateway
+
+jwt:
+  secret: skillfactory-secret-jwt-key
+
+logging:
+  level:
+    root: INFO
+    com.skillfactory.hotel.gateway: INFO
